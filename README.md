@@ -480,7 +480,46 @@ This README intentionally does not display CI, security, release or license badg
 
 ## Run MarketPulse
 
-Run the application from the project root:
+This repository belongs to team g06-t07. MarketPulse compares one instrument with its benchmark over the same period and exposes the same result in the terminal and in a Dash dashboard.
+
+The instrument is AAPL (Apple Inc.) and the benchmark is the S&P 500 (SP500). The lookback is 1 month and the interval is daily.
+
+### Final provider mode
+
+The final run uses the Bloomberg stage in APPROVED_SAMPLE mode. The data comes from the instructor sample files in the data/sample folder. It is not a live Bloomberg connection and it must not be read as LIVE Bloomberg evidence.
+
+The Yahoo Finance provider (src/providers/yahoo_provider.py) is part of the repository, but the final terminal and dashboard runs use the Bloomberg stage.
+
+### Installation
+
+From the project root:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The direct dependencies are yfinance, dash and plotly.
+
+### Terminal
 
 ```bash
 python src/main.py
+```
+
+It prints the provider and access mode, the instrument and benchmark, the period and interval, the instrument return, the benchmark return, the relative performance and the base 100 values.
+
+### Dashboard
+
+```bash
+python src/dashboard.py
+```
+
+Then open http://127.0.0.1:8050/ in a browser. The page shows the same snapshot as the terminal, with one base 100 chart containing both series. Press Ctrl+C in the terminal to stop the server.
+
+### Environment constraint
+
+A recent Python 3 and the packages from requirements.txt are enough to run both commands. Bloomberg LIVE data needs the instructor approved environment, which is why the sample mode is used here.
+
+### Evidence
+
+Checkpoint evidence is stored in the evidence folder, with one subfolder per student. The rules are described in docs/04_CHECKPOINTS_AND_EVIDENCE.md.
