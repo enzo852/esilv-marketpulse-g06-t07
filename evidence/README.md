@@ -1,6 +1,6 @@
 # Evidence
 
-For information, all three teachers we had during the tutorial approved this new structure: instead of different checkpoints, each student put their files in their respective folders. 
+For information, all three teachers we had during the tutorial approved this new structure: instead of separate checkpoint folders, each student puts all their files in their own folder.
 
 This directory stores individual MarketPulse checkpoint evidence.
 
@@ -16,19 +16,31 @@ Do not create a parallel evidence specification in this directory.
 
 ## Directory convention
 
-Each student stores evidence under their own GitHub username:
+Each student has one folder named after them, and the evidence for all checkpoints goes directly inside it:
 
 ```text
 evidence/
-├── checkpoint-a/
-│   └── <github-username>/
-├── checkpoint-b/
-│   └── <github-username>/
-└── checkpoint-c/
-    └── <github-username>/
+├── <student-folder>/
+│   ├── README.md
+│   ├── 01_terminal_python.png
+│   ├── 02_git_status_log.png
+│   ├── 03_branch_merge.png
+│   ├── 01_pull_request.png
+│   ├── 02_code_review.png
+│   ├── 03_yahoo_market_data.png
+│   ├── 04_instrument_benchmark.png
+│   ├── 01_final_market_data.png
+│   ├── 02_dash_dashboard.png
+│   ├── 03_final_pull_request.png
+│   └── 04_reproducible_run.png
+└── ...
 ```
 
-Each checkpoint directory must contain the student's checkpoint `README.md` and the evidence files required by the canonical contract.
+The official filenames from the canonical document are kept unchanged. They never collide across Checkpoints A, B and C, so all the files can live in the same folder.
+
+The folder contains a single `README.md`, with one short section for each checkpoint, following the model given in the canonical document. The filenames listed in it must exactly match the files in the folder.
+
+Each student only edits their own folder.
 
 ## Important
 
