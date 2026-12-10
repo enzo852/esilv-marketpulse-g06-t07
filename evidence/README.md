@@ -1,5 +1,7 @@
 # Evidence
 
+For information, all three teachers we had during the tutorial approved this new structure: instead of different checkpoints, each student put their files in their respective folders. 
+
 This directory stores individual MarketPulse checkpoint evidence.
 
 The single source of truth for all evidence requirements is:
